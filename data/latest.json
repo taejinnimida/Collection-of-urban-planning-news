@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 11:44 KST",
-  "run_started_at": "2026-12-26T11:44:15.032349+09:00",
+  "updated_at": "2026-12-26 18:37 KST",
+  "run_started_at": "2026-12-26T18:37:07.778402+09:00",
   "coverage": {
-    "items": 37151,
+    "items": 37124,
     "oldest": "2025-12-27",
     "newest": "2026-12-26",
     "days_covered": 365,
@@ -18,42 +18,38 @@
     "weekly": {
       "정책": 38,
       "법령": 1,
-      "연구": 58,
+      "연구": 45,
       "기사": 1004
     },
     "monthly": {
       "정책": 193,
       "법령": 22,
-      "연구": 272,
+      "연구": 245,
       "기사": 5433
     },
     "yearly": {
       "정책": 1500,
       "법령": 668,
-      "연구": 2177,
+      "연구": 2150,
       "기사": 32806
     }
   },
   "source_status": {
-    "국토교통부": "12건 수집",
-    "서울특별시": "11건 수집",
-    "경기도": "16건 수집",
-    "법령·입법": "27건 수집",
-    "연구기관": "92건 수집",
-    "지역연구원": "23건 수집",
-    "언론-도시계획": "8건 수집",
-    "언론-지구단위": "97건 수집",
-    "언론-정비사업": "97건 수집",
-    "언론-주택공급": "43건 수집",
-    "언론-지역정책": "31건 수집",
-    "언론-교통공간": "100건 수집",
-    "언론-도시재생": "100건 수집",
-    "언론-공업지역산업단지": "94건 수집",
-    "언론-스마트기후": "4건 수집",
-    "분야:정책": "39건 수집",
-    "분야:연구": "115건 수집",
-    "분야:기사": "574건 수집",
-    "분야:법령": "27건 수집"
+    "국토교통부": "수집 실패 1회",
+    "서울특별시": "수집 실패 1회",
+    "경기도": "수집 실패 1회",
+    "법령·입법": "수집 실패 1회",
+    "연구기관": "수집 실패 1회",
+    "지역연구원": "수집 실패 1회",
+    "언론-도시계획": "수집 실패 1회",
+    "언론-지구단위": "수집 실패 1회",
+    "언론-정비사업": "수집 실패 1회",
+    "언론-주택공급": "수집 실패 1회",
+    "언론-지역정책": "수집 실패 1회",
+    "언론-교통공간": "수집 실패 1회",
+    "언론-도시재생": "수집 실패 1회",
+    "언론-공업지역산업단지": "수집 실패 1회",
+    "언론-스마트기후": "수집 실패 1회"
   },
   "backfill_status": {},
   "municipal_notices": [
@@ -101,62 +97,28 @@
   "municipal_status": {
     "서울": "서울도시공간포털 결정고시 HTTPError",
     "화성": "화성시 고시공고 5건",
-    "과천": "과천시 고시공고 0건, 검색보완 0건",
-    "광명": "광명시 고시공고 0건, 검색보완 0건",
-    "고양": "고양시 고시·도시계획 선별 ConnectTimeout, 검색보완 0건",
-    "성남": "성남 지구단위계획 고시·공고 ConnectTimeout, 검색보완 0건",
-    "수원": "수원 기본·도시관리계획 ConnectTimeout, 검색보완 0건 / 수원 지구단위계획 ConnectTimeout, 검색보완 0건"
+    "과천": "과천시 고시공고 0건, 검색보완 RetryError",
+    "광명": "광명시 고시공고 0건, 검색보완 RetryError",
+    "수원": "수원 기본·도시관리계획 ConnectTimeout, 검색보완 RetryError / 수원 지구단위계획 ConnectTimeout, 검색보완 RetryError",
+    "고양": "고양시 고시·도시계획 선별 ConnectTimeout, 검색보완 RetryError",
+    "성남": "성남 지구단위계획 고시·공고 ConnectTimeout, 검색보완 RetryError"
   },
   "seoul_housing_news": [],
-  "seoul_housing_status": "공식 목록 0건, 검색보완 0건",
+  "seoul_housing_status": "공식 목록 0건, 검색보완 RetryError",
   "seoul_housing_link": "https://housing.seoul.go.kr/site/main/tvReportedInfo/list?cp=2&pageSize=5",
-  "maintenance_updates": [
-    {
-      "id": "c3d90803250434aa",
-      "title": "아현1구역 공공재개발사업",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWpaMzJ1dkgxS2psNWdHQXlvMnlKSjAySHJOYjZmZlRIT01hanhyVkw4Z0xNZDhIVktfazdfTXlTN2RLZFJ2VnFqZy1iLU1MaHVUbVRUc2oyOWRTcnlHV1pWU2hvR1BiMnRYLTJiTXhsTHFmaUNyS2ptOUpZOVZTMmhR?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-25",
-      "description": "아현1구역 공공재개발사업 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    },
-    {
-      "id": "e4f64502197a6af6",
-      "title": "(임시)옥천동 123-2번지 일대 신속통합기획 주택재개발사업",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFVlUlcxWTVsY1RyS20wZVdxQXV4MGd5NFlTXzZUcVBKVWdwLUl5UFpZMk9NYnRXdDFVaFVPSnFVRlJRcEVkREJfZlpQWDk1eEhqaFJGdXVCdnF5Mzc0Z3NEU2RqNGxFN1BYS1VIYkVPcjgwTG5sbVpBOW9yejc1X3Zn?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-20",
-      "description": "(임시)옥천동 123-2번지 일대 신속통합기획 주택재개발사업 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    },
-    {
-      "id": "8eac2eaabaf3435b",
-      "title": "자양1동 772-1번지 일대 모아타운 1구역 가로주택정비사업조합",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjlVazNsaGxtYm5JZmVlNkNMdjZ5Y24tUTFQSUtVQW1WWW5KOF9kVi1VaVdwOC1YdGRQS1BLUzdIM2VsLXp1b2JBdEwtYTRUdTJnQWhPcFN6bmRvRmIySWx4S1QxRERNTlQwVmQtaHB4WDFUVmxnQ201bFF1c0o2VFJnT0pKaE9YdkRLbkVudjVXMGtWVmxfZndsR1FDclk3cmptdzFuXzR1TGp3MmJOSHRIWVRVdw?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-20",
-      "description": "자양1동 772-1번지 일대 모아타운 1구역 가로주택정비사업조합 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    }
-  ],
+  "maintenance_updates": [],
   "maintenance_status": {
-    "고양": "0건",
-    "화성": "0건",
-    "남양주": "0건",
-    "수원": "0건",
-    "인천": "0건",
-    "서울": "3건",
-    "평택": "0건",
-    "성남": "0건",
-    "과천": "0건",
-    "광주": "0건",
-    "광명": "0건"
+    "남양주": "수집 실패: RetryError",
+    "서울": "수집 실패: RetryError",
+    "고양": "수집 실패: RetryError",
+    "화성": "수집 실패: RetryError",
+    "인천": "수집 실패: RetryError",
+    "수원": "수집 실패: RetryError",
+    "성남": "수집 실패: RetryError",
+    "평택": "수집 실패: RetryError",
+    "과천": "수집 실패: RetryError",
+    "광명": "수집 실패: RetryError",
+    "광주": "수집 실패: RetryError"
   },
   "items": [
     {
