@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-31 12:23 KST",
-  "run_started_at": "2026-12-31T12:23:22.827601+09:00",
+  "updated_at": "2026-12-31 19:27 KST",
+  "run_started_at": "2026-12-31T19:27:18.294892+09:00",
   "coverage": {
-    "items": 38092,
+    "items": 38164,
     "oldest": "2026-01-01",
     "newest": "2026-12-31",
     "days_covered": 365,
     "complete": true
   },
   "today_counts": {
-    "정책": 0,
+    "정책": 1,
     "법령": 0,
-    "연구": 0,
-    "기사": 30
+    "연구": 2,
+    "기사": 79
   },
   "period_counts": {
     "weekly": {
-      "정책": 31,
+      "정책": 34,
       "법령": 0,
-      "연구": 52,
-      "기사": 886
+      "연구": 56,
+      "기사": 950
     },
     "monthly": {
-      "정책": 194,
+      "정책": 197,
       "법령": 21,
-      "연구": 279,
-      "기사": 5459
+      "연구": 281,
+      "기사": 5524
     },
     "yearly": {
-      "정책": 1524,
-      "법령": 642,
-      "연구": 2216,
-      "기사": 33710
+      "정책": 1527,
+      "법령": 644,
+      "연구": 2218,
+      "기사": 33775
     }
   },
   "source_status": {
-    "국토교통부": "21건 수집",
-    "서울특별시": "10건 수집",
-    "경기도": "8건 수집",
-    "법령·입법": "20건 수집",
-    "연구기관": "90건 수집",
-    "지역연구원": "17건 수집",
-    "언론-도시계획": "7건 수집",
-    "언론-지구단위": "94건 수집",
-    "언론-정비사업": "98건 수집",
-    "언론-주택공급": "52건 수집",
-    "언론-지역정책": "36건 수집",
+    "국토교통부": "22건 수집",
+    "서울특별시": "9건 수집",
+    "경기도": "9건 수집",
+    "법령·입법": "22건 수집",
+    "연구기관": "87건 수집",
+    "지역연구원": "15건 수집",
+    "언론-도시계획": "6건 수집",
+    "언론-지구단위": "90건 수집",
+    "언론-정비사업": "97건 수집",
+    "언론-주택공급": "51건 수집",
+    "언론-지역정책": "32건 수집",
     "언론-교통공간": "99건 수집",
     "언론-도시재생": "100건 수집",
     "언론-공업지역산업단지": "94건 수집",
     "언론-스마트기후": "4건 수집",
-    "분야:연구": "107건 수집",
-    "분야:정책": "39건 수집",
-    "분야:법령": "20건 수집",
-    "분야:기사": "584건 수집"
+    "분야:정책": "40건 수집",
+    "분야:연구": "102건 수집",
+    "분야:기사": "573건 수집",
+    "분야:법령": "22건 수집"
   },
   "backfill_status": {},
   "municipal_notices": [
@@ -92,12 +92,12 @@
   ],
   "municipal_status": {
     "서울": "서울도시공간포털 결정고시 HTTPError",
-    "수원": "수원 지구단위계획 1건 / 수원 기본·도시관리계획 0건, 검색보완 0건",
     "고양": "고양시 고시·도시계획 선별 0건, 검색보완 0건",
     "화성": "화성시 고시공고 3건",
     "과천": "과천시 고시공고 0건, 검색보완 0건",
     "광명": "광명시 고시공고 0건, 검색보완 0건",
-    "성남": "성남 지구단위계획 고시·공고 SSLError, 검색보완 0건"
+    "성남": "성남 지구단위계획 고시·공고 SSLError, 검색보완 0건",
+    "수원": "수원 기본·도시관리계획 0건, 검색보완 0건 / 수원 지구단위계획 1건"
   },
   "seoul_housing_news": [],
   "seoul_housing_status": "공식 목록 0건, 검색보완 0건",
@@ -127,19 +127,28 @@
     }
   ],
   "maintenance_status": {
-    "남양주": "0건",
-    "고양": "0건",
-    "화성": "0건",
     "인천": "0건",
+    "고양": "0건",
     "수원": "0건",
+    "화성": "0건",
+    "남양주": "0건",
     "서울": "2건",
     "성남": "0건",
     "평택": "0건",
-    "광주": "0건",
     "과천": "0건",
+    "광주": "0건",
     "광명": "0건"
   },
   "items": [
+    {
+      "id": "33cefe58f3040ddb",
+      "title": "안양시, 전통시장·골목상권 5곳에 국비 6억 8780만 원 확보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0QldVcjBtT2poZEVqcWwyQUJZYkk3b2tUU21kdUZIT3NMOFF4cUxnRXdBQnUyU3JRY3p4SWs4NkJGT2NiSEhybHZHWFU5MkJROTJYblM1c0hGNnNNb1E0MEdBSmZCb050ZVVfetIBb0FVX3lxTE5UYmw5V1ZhWHRyQkdKRUh3aE9pRkt4dUJEYVZrOHRIUXhic3YwVFltQ2wwTnNlNjc5aFFjTEcwVkg1RGZseU5LY3IxWXhDSGRNLXMwalg5XzNKLVVGM2pEa2FkOGZ6TlYyUDFGTWIwTQ?oc=5",
+      "source": "한스경제",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "안양시, 전통시장·골목상권 5곳에 국비 6억 8780만 원 확보 한스경제"
+    },
     {
       "id": "3dbc9b093dea8c6e",
       "title": "안양시, 평촌신도시 6개 구역 모두 특별정비구역 지정",
@@ -168,6 +177,51 @@
       "description": "조합임원 해임 소집 10→20% 상향… 기부채납·기반시설은 유연하게 한국주택경제신문"
     },
     {
+      "id": "29e8548b1131181e",
+      "title": "전농8구역, 재개발 사업시행인가",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBESFRkc2h1dV92X2xtUTNaeWRuQnBDd3RueTdLQ0ZnbWMyZ1pMc0lBc2lwa0U5ZTJ2ZmwxVHZiTWFaclNWM2tnZXZncjNXVHVLNW1iZDhfMUdzbHE3RzdhUVJsQVZiTmgz?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "전농8구역, 재개발 사업시행인가 한국주택경제신문"
+    },
+    {
+      "id": "610acd8dda34b24b",
+      "title": "반포현대 재건축부담금 174억8,000만원 부과 받았다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcjZoeEpSSUhvR0gzY19rMF90dUI4MnNTbTdoZkVQN2ppdHc2RjNRaS1EeFlzeHFzUzBzaGZkcGpFV2Z3clJmc2t0b29aUHVocVpXOExJcThxM09oaHZvLXlfalBacU4z?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "반포현대 재건축부담금 174억8,000만원 부과 받았다 한국주택경제신문"
+    },
+    {
+      "id": "879c1e43bcfd05a3",
+      "title": "중동5구역, 재개발 관리처분인가",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZFk2cEM3dGFsTWdFVnV0cVNJX0lHZFhkRHAxU0VOLXdSTGdqcXRER205TFFaazNLZk51dG9ZcnE0ZkFzWDBUN2VYUkNMT3hzTVBWcVVTNnRldER0dHZzM0VESDhmT0xy?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "중동5구역, 재개발 관리처분인가 한국주택경제신문"
+    },
+    {
+      "id": "de5637a5f967a465",
+      "title": "경남마리나, 재건축 추진위원회 승인",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxOWE2TkdWR1RfYTIzU1poWEVuWHdTbkk3Ymk4MExMWE5xUGxkb3lwU21xNFk1Zk92dDZOd1Y1UWwtRm5hZXg4WHdJSzBBRzlmTUJCLXdJNGN2WnhudlI4QkdLek5wVXBU?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "경남마리나, 재건축 추진위원회 승인 한국주택경제신문"
+    },
+    {
+      "id": "ce15d02ef101f11a",
+      "title": "원효로1가 역세권, 재개발 추정비례율 100.08%로 추산",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HZ25venNzZklVWmptVXpLdW1uQTJvS3VlN2Q0MnB2T0N1SXYxQ3g1aVBucVB3NjhkV1JHYUJOUnk2djdGaXlwaUx5bE5ST203U0VfUFo0UEZ2em9aTnJsR1MxU3hhREFB?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "원효로1가 역세권, 재개발 추정비례율 100.08%로 추산 한국주택경제신문"
+    },
+    {
       "id": "8a4c8b141852fd9b",
       "title": "재건축부담금 통지서를 받았다면, 무엇부터 따져봐야 할까",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JeGE4SlFOR2ZDNm5aaGJ4ZEtXRUNUMnBPaTBVNDJ1ZTgxa0lXZWdxNXl5bkVQUFdhblc1eDdaMlRHbU5aUkp3Z25BTlpyR001Y3c3bnFPd3EzQldBRnNwcnhEMVR1TE1v?oc=5",
@@ -177,6 +231,15 @@
       "description": "재건축부담금 통지서를 받았다면, 무엇부터 따져봐야 할까 한국아파트신문"
     },
     {
+      "id": "e3043a55061482f3",
+      "title": "김경환 주택금융공사 사장 “재건축·재개발 대출보증 신설할 것”",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QaERTVDZlaUpmQVRiZmJyRzFiV3VpRDhSNFZXVFJNeW9EekJWWnBlUmRTaFNZQllCYlo4V2FaMXZOTXl4R3pISUxFdUs1NW8xdDM5b09IUE1qdw?oc=5",
+      "source": "한국경제",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "김경환 주택금융공사 사장 “재건축·재개발 대출보증 신설할 것” 한국경제"
+    },
+    {
       "id": "a1fed1be4ff8bc34",
       "title": "중구 장충동에 대형 거점도서관 조성... ‘공공기여로 토지ㆍ사업비 확보’",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qdkhPdWRlYVN1RTJHY0ZmWTVuVGtyMWdwUjViNi1wUjJTMmViU01vak9WTHlPR0ZTVE5GRGVteDAtWDcwTERGMTR0dmhLQ2pLemFfVTRlTDZGSjNFOU9KemZ5UVlzMTJkN0Jn?oc=5",
@@ -184,6 +247,24 @@
       "category": "기사",
       "date": "2026-12-31",
       "description": "중구 장충동에 대형 거점도서관 조성... ‘공공기여로 토지ㆍ사업비 확보’ 한강타임즈"
+    },
+    {
+      "id": "2d02d56caeeb4187",
+      "title": "주거중심형 복합개발 기준 확정…역세권 문턱 낮췄지만 용적률은 ‘바늘구멍’",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JQWhVdGdrSlhKTXZJZ2Q0X1B2clRRRzM2S3hpdkRLU3pDZEZLSzFoQWR0dUhiTVAxTkMwWjlWRm1DM0R6WUs4aTJXMzgyUVVPYngyLWFTMUx1Y19XdXlWaXJGU0hZRVllc3JzWlVBVElmY0E?oc=5",
+      "source": "하우징헤럴드",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "주거중심형 복합개발 기준 확정…역세권 문턱 낮췄지만 용적률은 ‘바늘구멍’ 하우징헤럴드"
+    },
+    {
+      "id": "0dcadb29b8b11199",
+      "title": "창신10구역 재개발, 신탁 시행자 지정 동의율 75% 재달성",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05MS1udmxTRl9FVGFEVVJaa0p3QWdDck4xN2gxMjRnR203UUViMkVBZk51ajZJdnpVcEpRRzQtWG04LXVrVUJ1cUxCeTFrNlY0UkV4Y2lCNTI4T1J0UnlMb0RHWDR2SXJjR3ZBR2QxSm5yZEE?oc=5",
+      "source": "하우징헤럴드",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "창신10구역 재개발, 신탁 시행자 지정 동의율 75% 재달성 하우징헤럴드"
     },
     {
       "id": "44b0b75de98fb92e",
@@ -213,6 +294,51 @@
       "description": "이재관 의원, 농어촌 빈집 실태조사 '5년 주기' 명문화 대표발의…도시와 기준 통일 청년투데이"
     },
     {
+      "id": "3279efd426c5769e",
+      "title": "제주 동부공원 단독주택 18필지 전부 유찰 ‘어쩌나’",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zUUtKMEQ2d1czME8zRFNTMFJOOUhObG95MTlaSEtfNTRsdFZrWXRINUtnYWdRRzJ1dDFNUXdYeklaa2tmdnJNVGxPQ0c1YXd0c3JqWTdIMmlnYmRfSTBZYVFIeU5rckluVXdr?oc=5",
+      "source": "제주의소리",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "제주 동부공원 단독주택 18필지 전부 유찰 ‘어쩌나’ 제주의소리"
+    },
+    {
+      "id": "8b8ffc4b6db0f851",
+      "title": "장태환 경기도의원, 골목상권 '민생예산' 집행 점검·현장 소통 강화",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtaVVIWXlRTExTaFR3b0wzV0dQYjJjb2QxRDVRYkcxV0NBU1VjOHlERTN4aE9COG9SMnNaT3psR05xblU1SFQyMkdaOFdjZw?oc=5",
+      "source": "전자신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "장태환 경기도의원, 골목상권 '민생예산' 집행 점검·현장 소통 강화 전자신문"
+    },
+    {
+      "id": "2052b14b2a27542a",
+      "title": "이춘경 철도공단 GTX본부 시설시스템부장 “안전에 방점 두고 노후 전철전력설비 개량에 최선”",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzOW1vQkdwTmhfWFRjbU9iZGh4MWppdlNBbGdhRnFUX1hjTzd5NUlFbEpCc0JXV0RQaUdpRjdXZDR1VWN0ZWZKZ0ZycHhEZmFqMHhTWFV2SjlGeHg2VFFwWDdIZlZPNWdXS1JZU9IBcEFVX3lxTE14UmF5WXMyYUtGdUw5bS15NTRTT05vN2xNOTJ2UmU5OGV4UW5CZ1IzejVFYl9zWk9ZTUtuY2RmbkRrcGxmMVhXUDgtdktmcV9RbzFob3c2UlNtSWFPZEV0b2JRbFRIUVRVSDBLd2w3NlM?oc=5",
+      "source": "전기신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "이춘경 철도공단 GTX본부 시설시스템부장 “안전에 방점 두고 노후 전철전력설비 개량에 최선” 전기신문"
+    },
+    {
+      "id": "d8df01bfed4f722e",
+      "title": "[세상의 불편한 역설-4] 빈집은 넘쳐나는데 잠잘 곳이 없는 사람들",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YLXBPTDh1am1RaHZIRncweUJVdUx4RU5yX0QtWlhkaURQVFFUcEtlMHlVRVJoNzBNUzZjVy1XNE1YQTg1ZVV2bTR0dlFJQzRFRHFUbFRQX0hLMVlsUTF1SWNkbGUtVlZSOGFUaEEwLTI?oc=5",
+      "source": "전국뉴스",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "[세상의 불편한 역설-4] 빈집은 넘쳐나는데 잠잘 곳이 없는 사람들 전국뉴스"
+    },
+    {
+      "id": "d2c8fe52b7ff067e",
+      "title": "“덕이동 민간임대주택 개발 제동”… 고양시, 지구단위계획 제안 불수용",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42el8zYzA2RkNGYU1rTDFpQjRqSEJlVEFST2p3bnJLMzc1MF9LOUFHcFNmcWtmYnJENUxTaklkQjZzUTVCYUplQjBJcWNhaDNCanFHbmdMUjdCWnpVN1lPT0YyWjVfYXlBV3pWYXJTTQ?oc=5",
+      "source": "일요서울i",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "“덕이동 민간임대주택 개발 제동”… 고양시, 지구단위계획 제안 불수용 일요서울i"
+    },
+    {
       "id": "98be1cecff602c2a",
       "title": "[2026 핫클릭 ②] GTX-D·E·인천KTX 등 철도 혁명 대계획 '원년'",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDUmo1anNtQ1NxV0VkbUl4UXhmMC1HeHhFRmtCeWdYVkFoQ0JsVnJkS2ZMbnp0THJ4TFZIZFdNc1lXR25ORlZoc2J3cnBxNVZVREdSemtaS1phNHFDNkhvNWlDdWVMRFJFSmVNY0xNeTY?oc=5",
@@ -238,6 +364,51 @@
       "category": "기사",
       "date": "2026-12-31",
       "description": "하남시, 위례신사선 하남 연장·GTX-D 황산 경유 예타 추진 건의 인천일보"
+    },
+    {
+      "id": "6f1512c9af089ea6",
+      "title": "인천도시철도 상행열차 진입음과 환승음, 새해부터 변경",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKUkNPTUl6SjR6YTJnQkh6NkNIRzJoR3R2b0tHVlRCY19xYndfRVM1X3E1ZFJLQ0FYdlJqaHdTMy1hQ05zeEUtWExwZS1UWTIyM1BKZ0RWbHF6ZFpRNDJVaFZQOWtVeWdPMEFJNQ?oc=5",
+      "source": "인천in 시민의 손으로 만드는 인터넷신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "인천도시철도 상행열차 진입음과 환승음, 새해부터 변경 인천in 시민의 손으로 만드는 인터넷신문"
+    },
+    {
+      "id": "1a53e8bab95a8848",
+      "title": "익산시, 원도심에서 시민과 함께 새해 연다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lWDlBM0VBcVhnR0hmLUNkLVZnZHRBcC1YekNLamNYbC13aE9PRkZvRENHQlRvVUVBMHFwZ1VQLUo2bFZ4U29rMmo1Q0FZeHNVakU2S3dRNUFCRE10YVRZZ3pqdDU?oc=5",
+      "source": "익산신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "익산시, 원도심에서 시민과 함께 새해 연다 익산신문"
+    },
+    {
+      "id": "89e813d2c94f84ca",
+      "title": "선거 땐 단골 공약, 현실은 재정 부담…대구 철도 지하화의 딜레마",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUQ2wtWGRydXRsUlZXenFRR1JHUHF0V2Z3T1RmUEdqLThxUWVodVJFcC1ZeEJUQmJxcWphMFZJZmNtQS0zdEwwdWhRZFBwQXJwdnlsRFdtV3RlNUZESEJ1eHhfTURFQ2FDcm8w?oc=5",
+      "source": "영남일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "선거 땐 단골 공약, 현실은 재정 부담…대구 철도 지하화의 딜레마 영남일보"
+    },
+    {
+      "id": "dea0918c0531c208",
+      "title": "李대통령, “대구 도심통과철도 지하화 신청안해” 언급한 뒤 논란일자 “추가의향 있음 연락하라”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IMDAxY3RiYU1YXzVwbk9Xal9oS0M4NTh4YnR3LUx6SWUzSFNTTVN6VGhPelZabDVHaERFeFpiTWFqeUpXUkhYNzBvNGRfeFVPVkFHVmxlRnYyUWMzQzhqOG1JYjVKNjhyR0xz?oc=5",
+      "source": "영남일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "李대통령, “대구 도심통과철도 지하화 신청안해” 언급한 뒤 논란일자 “추가의향 있음 연락하라” 영남일보"
+    },
+    {
+      "id": "34e6338fb87ceedb",
+      "title": "이 대통령 \"대구 철도지하화 미신청…추가신청 의향 연락달라\"",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kN1RzMWRBMEt1QlZPSGxXbWhzWjlxVzcxSnliTjlYSlNBNnpTUHVCWTZ2ZjRUcUhIRExkeVNPbDh0Q3V4MEFTUGRCYTdUQi15WFRZczNIZXRfYVBNNEdONngtX1lZWFk?oc=5",
+      "source": "연합뉴스TV",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "이 대통령 \"대구 철도지하화 미신청…추가신청 의향 연락달라\" 연합뉴스TV"
     },
     {
       "id": "9384cf20a971390b",
@@ -276,6 +447,24 @@
       "description": "원주 GTX-D·춘천∼원주 철도, 국가철도망 계획 반영 연합뉴스"
     },
     {
+      "id": "37783922bbf13458",
+      "title": "부산 북항 돔구장 건립…롯데 홈구장 사직구장 재건축 어쩌나",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jODlGRlhOZV8zbTZfWHFDODl2aHdrNm9kNERaYWZXQWotT3YxUzhfNDNiOC1CRUItVGwzMVpDa3hOWUYyaXktdFdZb2JmTDc2aW9FN0J1Vm5nZHPSAWBBVV95cUxQa3Z6NWt3YjJGVVcwU1h2YmVyZjRrdGxmY2ZScmo5SkZQdVdBcFFuVXVZLTc1Qk40ZTJ6TkNTRlRvX0thYXZ3T1FRc2pua0dnUklWMFhoVEVIMXVEYzlPOWc?oc=5",
+      "source": "연합뉴스",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "부산 북항 돔구장 건립…롯데 홈구장 사직구장 재건축 어쩌나 연합뉴스"
+    },
+    {
+      "id": "34b38f0c44db41e3",
+      "title": "계양구, 지역상권 활성화 5개년 전략 수립 착수",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZZHRUU3JZaXNGX05fcC10a2lmc1RaTURLd25mNUVBN2xOeERJRkk4QXFyQ0pPTVJUR3FKZE4ta0wxai1qY0JpeC1IVG5jZjNkMGhZUWxyV3pVRjQyNHhqZzB6SWU3UVBXamQw?oc=5",
+      "source": "애드뉴스인천",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "계양구, 지역상권 활성화 5개년 전략 수립 착수 애드뉴스인천"
+    },
+    {
       "id": "eb11d04fb7e5f553",
       "title": "계양구, 지역상권 활성화 중장기 전략 수립 착수",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rbzF1VXYwTFlsMjV1aE5uYWVOZENGbFI2blVfUldFaU02QklRZlZJYUpEampMQ0Jwdkppd3dtdllmRWsybUV5TFFhWmktd1V6Q09EMk1LYkplVEZQUGNlRWhDMmN6OUk5Yk42djlySVo?oc=5",
@@ -294,6 +483,15 @@
       "description": "중구 장충동에 ‘대형 거점도서관’ 들어선다…민간 개발 공공기여로 조성 시정일보"
     },
     {
+      "id": "c0aa1a6c6abad532",
+      "title": "화순군 화순읍 광덕리 도시재생, 주민 주도로 지역에 활력을",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aRnN4dXFxSkM3UVczcnA5Skp3UWJXSXJPREtRaFFsQWVIbU5JZHI0cl96UGhtUWRMMzNndHdvMWxJRER5T05aak5XdV8?oc=5",
+      "source": "시사일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "화순군 화순읍 광덕리 도시재생, 주민 주도로 지역에 활력을 시사일보"
+    },
+    {
       "id": "4c0afdd3c9468797",
       "title": "지역주택조합으로 건설업계 16위 오른 서희건설…공공주택·정비사업으로 보폭 확대",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CVTBIVF9JZHRlYVZudnlUanF5TkNySUw0VnpmTExqOW4wSnZfYXRXSzlMNE1DeGdHMElXakp2MG5ILUZKbU0yckppeTdxbG43MTVsUkk0M21hWEc2Wk9Z?oc=5",
@@ -301,6 +499,42 @@
       "category": "기사",
       "date": "2026-12-31",
       "description": "지역주택조합으로 건설업계 16위 오른 서희건설…공공주택·정비사업으로 보폭 확대 스마트투데이"
+    },
+    {
+      "id": "4c91eb26045119e6",
+      "title": "순천시, ‘둘리×순천시’ 콜라보 사업 80일간 원도심 여행 마무리",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPUHZHM0RUUmc1TDZxR0VCRkxwNVY0dURiR2g1VEdCbVJHSC1jQUtDLURZTHcyWWM1YklMcVVxb29PZkZKZmtRSHNaY0R1N2lyb3RjdUhpVFBqQ1pMRkdYb21yd1Y5b3NKSGNTLS1XcFNxWG5vV0ZJVTRYWGxhM2JqMnpqeUVOanpmZTA1YWk3RFlLb1N4ZWJCTDNpRmtJa25BUjVVSUVxNDZZTXFONDZMT0FLSk9DRGo0YUt5NkFodG9LTDRfbHN4aVMyQVBjTzJheF9QZVJXZUVQU1ZHd2xkMTNreGwxSVo0SnIyYWNjd1NYSkljNXM4YVFGMkpBSEtNSGJYb1A4Rkc5bm82Sm9nTGtiUVMtRkg4aUhOZ0hScEZhR1NBWlk2a3cycGw5Q1d5amdOS1Ezamo2aXFudEgtb3J1bjVvTFNScWxSbmZEM3NTWi1ZTHY5SVZlSVZETS1jV295TGRKUXZwaUJxNzF4bnFTSGcxczVQOGU0?oc=5",
+      "source": "순천독립신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "순천시, ‘둘리×순천시’ 콜라보 사업 80일간 원도심 여행 마무리 순천독립신문"
+    },
+    {
+      "id": "303902525a130dd3",
+      "title": "LH, 전세사기 피해자 지원금도 회계 누락…도시재생 이자 162억원도 빠져",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TcS1pbmNuWm1IYTZSNXlKUDN4el9BOHk5VE9hdFh5TDJ4Ukl4ZW9ZV1c2UWpoZ2VnUXdmbm1XblZnMDBuRXZqYkZvLXpKdTBWQ1d1dUJUQXlpVVBILXl2dWl6OFppUF9uSC1lZQ?oc=5",
+      "source": "세정일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "LH, 전세사기 피해자 지원금도 회계 누락…도시재생 이자 162억원도 빠져 세정일보"
+    },
+    {
+      "id": "155a5b2f51e131cc",
+      "title": "원주 철도교통 대전환…GTX-D 연장·춘천 연결 국가계획 최종 확정",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1dmE2ZTM3a2RUOFlJeHMxZmhLTkEySDhOU1RUVjN3a3VVMGhiMU4tUEU1ODdKa2tjX3hkT2dIX3BmQlozNklfeGVFTHNlZDhvdHpRMzVKMlk5QUNXSG9KTzZjQnY?oc=5",
+      "source": "서울경제TV",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "원주 철도교통 대전환…GTX-D 연장·춘천 연결 국가계획 최종 확정 서울경제TV"
+    },
+    {
+      "id": "283d5223d6cda617",
+      "title": "능포동도시재생주민협의체, 이웃사랑 성금 기탁",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tN0xrcFFydGkteW1CdXhDVVVzTFIxZTRadDUwMENKck1hSl8wNmQ0VXFnTGpPY1Zjel9ua1dMMlpPbVBMRS1CdVVPX2I2UVVUWFk3SU4yS3FSZk1kUWlLb1MzMTd2R0pFQ1hz?oc=5",
+      "source": "새거제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "능포동도시재생주민협의체, 이웃사랑 성금 기탁 새거제신문"
     },
     {
       "id": "afa87d409793cc6e",
@@ -321,6 +555,78 @@
       "description": "구리시, 6호선·GTX-E 확정…GTX-G 추가 검토로 ‘5개 철도 노선 시대’ 추진 브릿지경제"
     },
     {
+      "id": "7e9bfd67ff947217",
+      "title": "역세권 활성화사업 운영기준 개정",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BWmRrbmw1by1kbTlLb2NwV0psYllTRVNQRHphWDZ1TmVsWnE2djE2MVlpZ3ZVQmNXbDdwbTd2c1hSdXN0Mko4OUdBNGw5U1FyYmR1R3Y3OVhiM0VMY25v?oc=5",
+      "source": "분야별 정보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "역세권 활성화사업 운영기준 개정 분야별 정보"
+    },
+    {
+      "id": "4fbfa1a13aefa9d0",
+      "title": "마산·진해 구도심 ‘쇠퇴’… 행정·상업 기능 ‘창원 쏠림’ [부울경, 창원에 통합을 묻다]",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XZWtaNlU1cG5QWUFyOU5vYXNVX1VfM3NEREpuTGtRSVVROWFvUEFEVkZzMi1XN0cwU0ZQaXc2WmRuWnlYb2ZoMjJja3E4VGU0SEJlS3NLcXlPUjh6YzJhN1ItNVhmakZ5bnhmc3JRbk9IOHZL?oc=5",
+      "source": "부산일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "마산·진해 구도심 ‘쇠퇴’… 행정·상업 기능 ‘창원 쏠림’ [부울경, 창원에 통합을 묻다] 부산일보"
+    },
+    {
+      "id": "f8297dc899b80a6f",
+      "title": "인천도시공사, 검암역세권 S-2BL 공공주택 건설사업 통합심의 통과",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSODB6am5Qa0VRV0EtUjBfQ0Z5dGlYcHdGcWpvQXRtTkZ4RnF4UXFOTDhNV1JDSGhCTURyNFlyN2ltUll3OXFyMEx5Nlo0Ulh2NEVQaDVMQ2o5QUlwOXZva3RKbEk?oc=5",
+      "source": "매일일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "인천도시공사, 검암역세권 S-2BL 공공주택 건설사업 통합심의 통과 매일일보"
+    },
+    {
+      "id": "f7a0375c89a4d4ed",
+      "title": "인천 제물포구, 2027년 원도심 재도약 선언…4대 구정 전략 추진",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tb2cwWFkxRXJhbEh2bVBLbE1PaG5ROTF6VEVKMjhyNm9NckctdThaY0ZyczJldzM3d1VTLVFaM21kRTRtQVMwN0J2V2MySlQwQ19Ud0I3dm9LZ2hCeHRFVjRpdW4?oc=5",
+      "source": "매일일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "인천 제물포구, 2027년 원도심 재도약 선언…4대 구정 전략 추진 매일일보"
+    },
+    {
+      "id": "766ce9f8436bff5b",
+      "title": "인천 계양구, 빅데이터 기반 지역상권 활성화 전략 마련 나선다",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFUHozandFM2NkUVE3S3ZQVXJCUUJ3V0lOYkZucW9CNWZjTkc2OG9BR1V2Z3NjMVNEOF9nQnVManVxNExOS1N4UmdtSXQ3Mm9Gc19oWnhQMUVCRknSAVtBVV95cUxQRVB6M2p3RTNjZFFRN0t2UFVyQlFCd1dJTmJGbnFvQjVmY05HNjhvQUdVdmdzYzFTRDhfZ0J1TGp1cTRMTktTeFJnbUl0NzJvRnNfaFp4UDFFQkZJ?oc=5",
+      "source": "로컬세계",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "인천 계양구, 빅데이터 기반 지역상권 활성화 전략 마련 나선다 로컬세계"
+    },
+    {
+      "id": "918f4caad4033bd5",
+      "title": "분당 재건축 '세대수 변경' 간소화 길 열려…‘공공기여’ 감평법인 추천권도 획득",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcUpFemxjeXJUNUtyV2JFOE9kazFDdDE4MFNnMlJ6N3ZIX01JNW1RTzlTOGJBQjdNdThKcC1BdGM0a0NpU2tqQ25Xbjk3bU1sRk1Md3RTallxdDJxbFBGbF9meG9zaXRY?oc=5",
+      "source": "디벨로퍼뉴스",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "분당 재건축 '세대수 변경' 간소화 길 열려…‘공공기여’ 감평법인 추천권도 획득 디벨로퍼뉴스"
+    },
+    {
+      "id": "28b63e7d0db4004a",
+      "title": "용산 원효로1가 역세권, 정비구역 지정…최고 40층·2743세대 재개발",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JSHVCNlBsakladjFLNmhzZF9fNWZ6ZmxQTXRla2NxNFdpQ3p0Si0wQVBseTNMWXVNeEpLelN2VmNZcEMyU0p5WFYwM2F1SlpXaUZXbkdLRFRkS0xzQ3pJT1RXNUdJN3V4?oc=5",
+      "source": "디벨로퍼뉴스",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "용산 원효로1가 역세권, 정비구역 지정…최고 40층·2743세대 재개발 디벨로퍼뉴스"
+    },
+    {
+      "id": "fc8e4fc07c90161d",
+      "title": "전농8구역 재개발 18년 만에 사업시행인가 통과 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VUVpGaG5fMGhma25uVDl4Vnh5S2dfdkUzZDlickxQNGRNUFh4SWRUcy1YMzlBT3BVaDRObFA1ck5kcFRSeFlxUDJTYw?oc=5",
+      "source": "더코리아",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "전농8구역 재개발 18년 만에 사업시행인가 통과 > 뉴스 더코리아"
+    },
+    {
       "id": "6aeaff1fabff7bb4",
       "title": "포항시, 민생경제 성과 발판 삼아 2027년 지역상권 활성화",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwcHhDU0lxamV1cjdlbnMyV21RSF93aHBKTnlHRWpuWEFacmNUTW1jVDhRbElRRl80Vi1vTEMzSl9xNGRnb2QyUlZhUS1OVnY2ZTl3MnJDeENKdHVfVmQxblhTajFQa2ZxcXRtTTBxYjduTlNf?oc=5",
@@ -339,6 +645,51 @@
       "description": "정비사업 중단-도시재생에 1조 낭비…서울시 \"시정 달라져도 견고한 주택공급\" 뉴스핌"
     },
     {
+      "id": "9bce55a2c4e6b79a",
+      "title": "올해 수도권 민간주택 착공 목표 미달…용적률 완화 기다리는 1.8만가구",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WTjRFcUNsOVlvRjNMQ1gyMm9CV25FSnBGNGg1SnRfSEl4RExxVnpFcWZPUnNZLWQxV21vMDF5c0MyY0VQZTIzNFRHZHJGZEFnN2lhSGJCQnhwLUxk?oc=5",
+      "source": "뉴스핌",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "올해 수도권 민간주택 착공 목표 미달…용적률 완화 기다리는 1.8만가구 뉴스핌"
+    },
+    {
+      "id": "63bbfb9c717f3b0f",
+      "title": "제5차 국가철도망 구축계획...'GTX-D 원주·원주~춘천 단선전철' 반영",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kYktzNWx6NUhRNllCNlRfekIwUjMtOWgwQTFleHRIbXBvU0hjZFVQVU5zWGZDbm15YmVtQlY1N0RlQ3pJX2RZYmMxVDVBMWxnaWwyY3RIMGdRQ24x?oc=5",
+      "source": "뉴스핌",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "제5차 국가철도망 구축계획...'GTX-D 원주·원주~춘천 단선전철' 반영 뉴스핌"
+    },
+    {
+      "id": "228130cab4de460c",
+      "title": "경기도 \"택지 지정권 330만㎡로 확대하고 광역교통 예타 면제해야\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2VjEwNnVPUnRHcURIczRseG1CSXhOWFBJZEJTZjQySjV6aEEyMTNnR2o2djVsTnJaQWRtTzlBcHAydlo3c2loSXBTWVA2M0ZtOHhuTE5SSncySEVk?oc=5",
+      "source": "뉴스핌",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "경기도 \"택지 지정권 330만㎡로 확대하고 광역교통 예타 면제해야\" 뉴스핌"
+    },
+    {
+      "id": "6ec76afe9f994840",
+      "title": "장동혁, 李 '대구 철도 지하화 거부' 주장에 \"명백한 '가짜뉴스'\"",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZUnJBMnl3emRLYU5jd1FORFdHWEkzdjBQc0FzQllEUC1BV0pVdGZiOWpZUFlKZzJLd1FId3h1RTRQcl9WT1V4UkpzTHllV1NBZGpDQzc1Y0tOLVI5OHZqTkUxTVhxc093QTRlWWJFRVU5eXEyZC1WSWxaUdIBgAFBVV95cUxOZExrQVBVSlJmME5ESTVwczhVZ1NTZTB3MFRMcGRxOHdiZDdlR2RFaEhDQzVHV01fb1g4VDZYbG9uNzV1YlNOY1ZfNW15U2N2UTVDOEtZTmp5TUlpQ3JhSDBDNEZLZzhpWHI3WUVOcE1NVlZEdlgwY0s2TTFtSWw4Tg?oc=5",
+      "source": "뉴데일리",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "장동혁, 李 '대구 철도 지하화 거부' 주장에 \"명백한 '가짜뉴스'\" 뉴데일리"
+    },
+    {
+      "id": "668d3bf97df4af71",
+      "title": "인천 계양구, 6300만원 투입 상권 활성화 전략 수립…전역 대상 6개월간 조사",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lZ3dTbEdNQWxRc3RTWTd6Z191eHVfT25GZ2hqQTR0M1k5LTdRc2pxa3NQbno0eTdhbzlvRUpqRWp5aHJXRWE2MnJwZE5WRTZtRlpSczljMmZ3QjhDVTlwVEFBVUd1T284?oc=5",
+      "source": "녹색경제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "인천 계양구, 6300만원 투입 상권 활성화 전략 수립…전역 대상 6개월간 조사 녹색경제신문"
+    },
+    {
       "id": "a46c4830991dbd2b",
       "title": "미분양률 높아도 기업 입주수요 확인되면 산업단지 조성 가능",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15cVpqNndjTFFPM0FWRElJZDJtYXo1UzFBRm1vajJnNjhoamI3Q2xyRUQ0aFU3czJDOEFRTVJYTnNYWVpMWElCdGkxbERfaV9sdnF6X1R0TW9JSUZOTThXRXRUNTF4bHR0OTVGdA?oc=5",
@@ -348,6 +699,15 @@
       "description": "미분양률 높아도 기업 입주수요 확인되면 산업단지 조성 가능 기계설비신문"
     },
     {
+      "id": "ca836ed9f324354e",
+      "title": "고양시, 덕이동 민간임대주택 지구단위계획 또 ‘미수용’… “계약 전 확인” 넘어 단속 시급",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFZvckNZRlZMMDR0VE92eTNiSGlHSHJra1BJVGVEaURYR0dqaFhNSHBjdXVndXNFbXRvNXVFaFk4RXNlRXRMQmptZ2VTSlYzdHduQmtTbkM0eVZySms1ZGNJUjNYVGVZajU3M1MzUUNMd3BZT2R4OENQYkRmNWkzcVc3b3Y?oc=5",
+      "source": "글로벌이코노믹",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "고양시, 덕이동 민간임대주택 지구단위계획 또 ‘미수용’… “계약 전 확인” 넘어 단속 시급 글로벌이코노믹"
+    },
+    {
       "id": "c73f2a9e77f78e11",
       "title": "홍성 원도심·내포신도시 연결 속도…630억 규모 도로 신설 추진",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5Q0N6SWRoWV91TnV5NlVKZ3NnMEZaXzlkcnYzWEQ3MWlFQXB1UkV5Y1QxaHQ0V2FtN0k4Qm5nTElEa3RWc0pnd1duMnVodTBpbXBTYXUtejNaNE8wUml0MC1hVlQyem9UYWZzVHRTQXZZQQ?oc=5",
@@ -355,6 +715,33 @@
       "category": "기사",
       "date": "2026-12-31",
       "description": "홍성 원도심·내포신도시 연결 속도…630억 규모 도로 신설 추진 굿모닝충청"
+    },
+    {
+      "id": "cc5856b0de70a33e",
+      "title": "인천교통공사, 시민 참여형 도시철도 안내음 개편",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hUGF1Qjlzd3Zway1BVEdTN2dkY2FsUEhGV0pXZUFhSlFwQU5SeUVkQnhKZ2p5cFAwakJDS1JaTm5tU2QzcWlocDhXNXBfY1VkYlFwUE85UEVmbEJXajkxaS1hcw?oc=5",
+      "source": "국토일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "인천교통공사, 시민 참여형 도시철도 안내음 개편 국토일보"
+    },
+    {
+      "id": "afa03ec8fc198a9a",
+      "title": "국토시론",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CR0JEQlFMVU5SVkc5U3dJeHNuV3FCZ0U1VmQ5c01HUmR0Mk9rZjRQeFI5bUlwdi1TanVFNmV0N2VTY3ZNUG1HanR1MzM3QkZWWWhTV3Z0dWVfakxEWHdnSkRRcw?oc=5",
+      "source": "국토연구원",
+      "category": "연구",
+      "date": "2026-12-31",
+      "description": "국토시론 | 2026년 11월호 vol. 541 | 월간 국토 국토연구원"
+    },
+    {
+      "id": "a82c00198a1c5905",
+      "title": "또 대형 인프라 품는 동구 환호 “원도심 상권과 보행로 잇겠다”",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQi11R3VLMFdxQ2k4TGlTMVppMU5HX1JfTS1TcXREa05BMWw4SE1hc3dwdDY1RHJ3cENnY3dPMTlPNXVxN1ZGR2N4czVFZWIwVEQ2MHFxUFBfM2Y3a0txNTRzcXBTYkhyMWU2SWVPZlVxUGtNbm9sczU2Nm0zLTV2NVJZNEFPWmlqN002YWRB?oc=5",
+      "source": "국제신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "또 대형 인프라 품는 동구 환호 “원도심 상권과 보행로 잇겠다” 국제신문"
     },
     {
       "id": "aa18883b3d975fa6",
@@ -373,6 +760,87 @@
       "category": "기사",
       "date": "2026-12-31",
       "description": "반포현대 재건축 부담금 175억…강남권 첫 부과 경북매일"
+    },
+    {
+      "id": "25e6f309bf086dce",
+      "title": "울릉군비 수십여억원 투입되는 공공임대주택 사업, 부지선정 논란…의혹투성이",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55TkpEQlRHNW5OUEtNVlAtZmdxQndOYWwwRWJZWDFlX1NQWG0wSlE2eHd4Vlp1OHZZM05XUnBhcTYtYzRsbGxQa1pEd3FCamI1ajZ2ejQ5cHhZZw?oc=5",
+      "source": "경북매일",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "울릉군비 수십여억원 투입되는 공공임대주택 사업, 부지선정 논란…의혹투성이 경북매일"
+    },
+    {
+      "id": "dce112de65142167",
+      "title": "양산도시철도 개통...31일부터 본격 운행",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2ZkNhMTRiYmplM01JOEswcWQydFp5RFNvYWZMUDVnbWtJcFJfMHZSZkh5VzNYOTJBbEl2U2ZVeWFFWTUtUHIzMWF4LXlBbDV6RDBXM1gyS2ZUdzNNZ0xpaFY5Nnl0WURseF84?oc=5",
+      "source": "경남미디어",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "양산도시철도 개통...31일부터 본격 운행 경남미디어"
+    },
+    {
+      "id": "9f7b39f07baf0f9d",
+      "title": "李대통령, ‘대구 철도 지하화’ SNS 정정…추경호 “돔구장 탈락도 해명해야”",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wdVBIMzNNM3FfU3lFcHJYczZmc05GcjFWaDBWOUdUdm1ISmxjMVFPR2tZUFEyZ0hLdWluWXpVMU5JaDNISkFIRkpzVnA0QzZkNUZUSHRrclV3aG8?oc=5",
+      "source": "경기일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "李대통령, ‘대구 철도 지하화’ SNS 정정…추경호 “돔구장 탈락도 해명해야” 경기일보"
+    },
+    {
+      "id": "534348361ef92fa0",
+      "title": "구리시, 제5차 국가철도망 구축계획에 6호선 연장·GTX-E·G 반영 … 5개 철도 노선 시대 연다",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YdGdKbmlJRExoYkY3bXFaUWZCdTdGWXUxc0NTeDRsV1pVaGI0UHdKQjQ3UjU3aUhSVkNaOWVjd1hKQXJNU0t4OThzOU5kWEtscFVHR0xzOVAxY0o4WTZsTEN3?oc=5",
+      "source": "경기신문",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "구리시, 제5차 국가철도망 구축계획에 6호선 연장·GTX-E·G 반영 … 5개 철도 노선 시대 연다 경기신문"
+    },
+    {
+      "id": "067e5500b7368425",
+      "title": "경기도, 공공택지 지정권 30만→330만㎡ 미만 확대 제안… 광역교통 예타 면제도",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXl6MWxianh0NGhVWUx5dm1jM2ZNazhiZlhUU083a1JCdnZoWmJjaXJUdkRRTl9VMWFodmg4b29maEszWUxOdXAtTUJ0Z1JCRld2ZnpMZGVBZjZIYjZqLW1tM1g0ZHBDR09EZlJOaW5hMmx3NHZmU29zRUktNVhXQ2hJcWY?oc=5",
+      "source": "경기도",
+      "category": "정책",
+      "date": "2026-12-31",
+      "description": "경기도, 공공택지 지정권 30만→330만㎡ 미만 확대 제안… 광역교통 예타 면제도 경기도뉴스포털"
+    },
+    {
+      "id": "2f46d71ad09d4fe8",
+      "title": "광주시, 초월읍 학동리 일원 기업 공장 집적화 추진…산업 유통형 지구단위계획 결정·고시",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rN05JLVhyOE03M1U3RnJhYnVvenR3SkcyM3JCNUdfWUZxUHM1NTN3V3g0MGU4ZzBGNFZYSGk0bEF2bVRaV2xnV0szSEtkdHJZeC10N0sxaS05RjVWRkFUYzhRNVZpWnFw?oc=5",
+      "source": "경기남부저널",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "광주시, 초월읍 학동리 일원 기업 공장 집적화 추진…산업 유통형 지구단위계획 결정·고시 경기남부저널"
+    },
+    {
+      "id": "cc668210641bc30d",
+      "title": "건축공간연구원 인사(2027년 01월 01일자) | 보도자료",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzI4R2thT3JQNjdMMVJ5ODhfVWpEajZfa21PeEtiendNRS1YSngyMV93ZDl4TXJZOUlGQ1k2WUtSalBIYk5SbUhRNjVWNFhyZVMybVhzYnFiV0FIa1lhSFFKZ2lZVUdGeEkyNWF4d0RWMkdaeFZDRWlfUW1hQUtmVTRmanVLakxPaHQxVXpsZTFfOFRvWVlZ?oc=5",
+      "source": "건축공간연구원",
+      "category": "연구",
+      "date": "2026-12-31",
+      "description": "건축공간연구원 인사(2027년 01월 01일자) | 보도자료 | auri 소식 | 소식 건축공간연구원"
+    },
+    {
+      "id": "0da1cccd321e287d",
+      "title": "홍지선 국토부 장관, 취임 100일 맞아 고양창릉·GTX-A 현장 점검",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPMl9UaVpodHpkVUFQQWE1Z0UzbjQxRFNTQXhEajJBVGtLNmY1M19DNThtWHlmSGZJY0lMMXlURW9EYWdlSjJmM21BYjFEWTFob1FjaFZZRWRfOF90Z1dIZ0ZIcjBKdw?oc=5",
+      "source": "건설이코노미뉴스",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "홍지선 국토부 장관, 취임 100일 맞아 고양창릉·GTX-A 현장 점검 건설이코노미뉴스"
+    },
+    {
+      "id": "f91253616d38eb77",
+      "title": "GTX-D 원주 연결·원주~춘천 단선전철 국가계획 최종 반영",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ES21KS1lMeVU4U2Zpc1pyX3p5NS1INGJfR2k3YW5WbGFNMEJDaTVMTExIRVIzRXluQ09GeEdwR2hINklpSU80eFRQOXJEQ0VzRlc4UXJQWmFkRkk?oc=5",
+      "source": "강원일보",
+      "category": "기사",
+      "date": "2026-12-31",
+      "description": "GTX-D 원주 연결·원주~춘천 단선전철 국가계획 최종 반영 강원일보"
     },
     {
       "id": "92b9eedafea6d6e0",
@@ -445,6 +913,15 @@
       "category": "기사",
       "date": "2026-12-30",
       "description": "서울 역세권 주택 공급 속도 낸다… 용적률 500% 이내 복합개발 추진 현대경제"
+    },
+    {
+      "id": "58e8b980dcb9fa59",
+      "title": "영천시, 도시철도 1호선 도심 연장 사업 신규 확정",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdlVsNUVIWUdqdjk0NktNWWM0dlhvMGNHR2xUTTZyTTcyTExqSEVYVzEwR21seVJJbVVPUlFEZlNTc194TFJXMzVLX3dkbDZvdUNuZ21Dbnl1Y1B1SFBVRzhBVnJCb0RaZTMw0gFvQVVfeXFMTlprbkoydVp6QTFHaXZaQUdDR3ByNmNPREJPZ1YxR1gtVXoxdllSNUEwcU1LQlIxYlBET1lfWXljcC1NZnV4R3k1NEkxTHR4ZG1Fcmw3anZxekpBdzFvZDBvcHYxT1VYR2RQMWJiMk9F?oc=5",
+      "source": "한스경제",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "영천시, 도시철도 1호선 도심 연장 사업 신규 확정 한스경제"
     },
     {
       "id": "cb313caca94555d8",
@@ -726,6 +1203,15 @@
       "description": "임광3차아파트 재건축조합 전기·소방설계 용역업체 선정 입찰공고 한국주택경제신문"
     },
     {
+      "id": "51b5acf0b0578a15",
+      "title": "한양1차아파트 재건축조합 건설사업관리(CM) 용역업체 선정 입찰공고",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ODMtSnU0S1FMdmxHck5EbU9oYzg0MTdqQndiZTRQdUVMTi1GeWZmMlVmenRCbHU4bVp3SEtadWV0TWNxZU5RUmZFclZ1cV9pU3BaOUdlQ2pFYzlMdG00eE1lR3hXZDNY?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "한양1차아파트 재건축조합 건설사업관리(CM) 용역업체 선정 입찰공고 한국주택경제신문"
+    },
+    {
       "id": "2363fbdad085efaf",
       "title": "[성동구 왕십리역C 역세권 활성화사업] 왕십리역C에 39층·251가구…공공주택 48가구 포함",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04cDhDZjF3YnNBQTVsMzNEYXFEN2E5Z1BPS1VwZVQxOVM4cVVxRC10WVhrSkFleHBRMEU5Tmhhb0FXS2ZuVWxjY3NiNnRINWdjdlprX3ROOXh0d2sxQ0VSUGE0ZENLYVRCeW50X1dB0gFwQVVfeXFMT011RWZrcVp0R1NWRGRTS1drMzJZYlVDb20wQ2h2SkZOUy1GczZ4MHZCSzJkUmdCZHMzdy1tU1NQRTdxcXFMejFpVkVvWm45MkJwZHJ5enBTcmc2d1Z6NUpMeXExMjZmbFdFQk5DclQxZg?oc=5",
@@ -807,6 +1293,15 @@
       "description": "'용적률 500%' 도심복합개발 운영기준 발표... 서울시, 내년 상반기 후보지 공모 한강타임즈"
     },
     {
+      "id": "0c9e858b85980361",
+      "title": "하우징헤럴드 선정 2026 정비사업 10大 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lbGtUODhkZzlpWXYtdlBHYTlzVnhZLVNYb1BOSTBPdHl4Z1I0dFRHSXNVUzhZazJESW0zWXBtbXd3VUU0WHR2TnFKdW9qRENZN255SFVkdzdubnV6ZjlEWngxRHZXNnNqUk5CNmhMSFNSYk0?oc=5",
+      "source": "하우징헤럴드",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "하우징헤럴드 선정 2026 정비사업 10大 뉴스 하우징헤럴드"
+    },
+    {
       "id": "495d03f6fedfd8ba",
       "title": "자양7구역, 정비계획 변경... 917→ 1,065가구로 148가구로 148가구↑",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hX1BJNTYyM2VQRUhHWHVDdzhweEFmaUQ3dEJ1emNsS0hIWWpBMkFFYkNRMFQ4Sm5Kbkk3bDZEbGJaY1NFTVV2Si1BNHNlQWhGbmF4RjExTkgwVDNoX1M1SU5LTFNTSlRJdjNGOFNTQ1c?oc=5",
@@ -841,6 +1336,15 @@
       "category": "기사",
       "date": "2026-12-30",
       "description": "부여군, 원도심 가로활성화사업 주민 의견 수렴…2차 공청회 예고 프라임경제"
+    },
+    {
+      "id": "4edecc8f96b2167a",
+      "title": "포항시, 2027년 지역경제 회복 총력···소상공인 지원·상권 활성화 추진",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90VDFiT19FZ0RuWXJBR2Z1T1R0c245TzdlR2RQMFYtdm5OUGtpZmIzdkhIaFdzZTA5VlNHLTlreW95OUphQ1BYajhCTUZhVXJKNWdITUN6V1BaZjNwYUZNSGVfeHhxS051TDZ6WEl2VWJndw?oc=5",
+      "source": "프라임경제",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "포항시, 2027년 지역경제 회복 총력···소상공인 지원·상권 활성화 추진 프라임경제"
     },
     {
       "id": "a6026e1a9a5b6d51",
@@ -1023,6 +1527,15 @@
       "description": "삼성물산, 2조원 규모 광주 신가동 재개발 수주…올해 누적 '14.8조' 역대 최대 [공시pick] 조세일보"
     },
     {
+      "id": "e66b82e1c6364494",
+      "title": "[시장분석] '빈집 재생'은 반토막, '철거'만 119억 폭증… 614억 나라장터의 역설",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Uzh4M3kybkFoa2R3OGw1OXRKdU5qWV9QbUVLMDhWRGZvSGJVcWRpM2IxVC05RTY4WlRYMG1ESm9ReG1NX0E5WVhRMlhIcFc1REVHU0xVNnVVM0s3SG45OW9ERVk1UzdhOWVPQlRn?oc=5",
+      "source": "조달경제신문",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "[시장분석] '빈집 재생'은 반토막, '철거'만 119억 폭증… 614억 나라장터의 역설 조달경제신문"
+    },
+    {
       "id": "dfaeb6f008840b93",
       "title": "서귀포 원도심 상권에서 2027년 새해 첫 순간",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rTkI4cWlTWkRPMlI1cHMtdTBNRmRBU0lNVjV3VmRWSFVPQk5rOFl1Z0poZnBlVm5VbkoyelQtN2M0Z1Z3bTc1UVFmMnlGb1RUX19mX2lQUlVGOTF4dUhqZGdLeUo0aEJ2?oc=5",
@@ -1057,6 +1570,15 @@
       "category": "기사",
       "date": "2026-12-30",
       "description": "서귀포 원도심 상권에서 새해 첫 순간을 제주매일"
+    },
+    {
+      "id": "4b1384b53d4abf03",
+      "title": "대도시권 광역교통시행계획 ‘국토 균형발전’ 올인",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YUxCVWlrV1kzMjZtUlFEMlQ3MkFycE9vSHNQYk1CQXhTQkd2NGRSS0t6QzIyaDBtTzRDMWgtT1ZBQ0FvcklONW5IZ3Itc2hSLUt2UHFyZG1xbksxa0JDSE8waHNqQy1C0gFsQVVfeXFMTUw5NFpleWRzMkJ2QVVabEpYcktpUmNuUWpxcVI1YzJMakt6UnplZ3IyMV82OXJES2VLOVBnQ1lPTVZiMVlzNndoaFB5Mk5Bbl91N2htb2JQdHFhYXlnSHZNXy1RQlFwZjJuQm5h?oc=5",
+      "source": "정보통신신문",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "대도시권 광역교통시행계획 ‘국토 균형발전’ 올인 정보통신신문"
     },
     {
       "id": "b1446770c133260b",
@@ -1192,6 +1714,15 @@
       "category": "기사",
       "date": "2026-12-30",
       "description": "충남도, 얼어붙은 골목상권 살린다…2조원대 지역화폐 추진 인더스트리뉴스"
+    },
+    {
+      "id": "b51f9c16fc3b96b8",
+      "title": "어두웠던 골목이 동화마을·정원으로, 순천 원도심 주요 거리 정비 및 야간경관 개선",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15cXhWSXUtaG91N2dOU1JlV0haMUpXZ2xoNHF4QnAybDZPelRmbjZqZTNLQWxuRnVEQ3dqTmt6NlN2T0tN?oc=5",
+      "source": "이트레블뉴스",
+      "category": "기사",
+      "date": "2026-12-30",
+      "description": "어두웠던 골목이 동화마을·정원으로, 순천 원도심 주요 거리 정비 및 야간경관 개선 이트레블뉴스"
     },
     {
       "id": "2f4264674e968fc5",
@@ -1408,537 +1939,6 @@
       "category": "기사",
       "date": "2026-12-30",
       "description": "서울 역세권 2만~6만㎡ 노후지역, 주거중심 복합개발 추진 어반톡"
-    },
-    {
-      "id": "942207aa5720df70",
-      "title": "돌봄·원도심·골목상권… 민생현장만 33번 찾은 시흥시의회",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YODg0N0dmR0syM0U2UFFBcFJFWU00dF9IdXlUdXYtaS1Zb0d3ZUp1cDNQbXlSb0hXN2h0R0xUR0ZhN0tBb2xvZjJrUGE?oc=5",
-      "source": "아이뉴스24",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "돌봄·원도심·골목상권… 민생현장만 33번 찾은 시흥시의회 아이뉴스24"
-    },
-    {
-      "id": "68d1fa107a35cd67",
-      "title": "[아유경제_부동산] 서울시, 주거중심 도심복합개발사업 운영기준 마련… 용적률 50% 이내",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00T2pMWE1oLVpVSU02RV9DMDlOX3Jac3NPWEFYblV0bkt3MndERm16QmE3N3ZUZkM3Z21fS2dfTDFKcndqZGhod2RjdkVocWpIdWlNYlRRYzJYU3ctUGRqRnVQMkt2eUROVDBF?oc=5",
-      "source": "아유경제",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "[아유경제_부동산] 서울시, 주거중심 도심복합개발사업 운영기준 마련… 용적률 50% 이내 아유경제"
-    },
-    {
-      "id": "a6bb67216d194a5f",
-      "title": "[아유경제_부동산] 소규모주택정비사업 인ㆍ허가 의제 대상, 용도지역ㆍ기반시설 관련 계획 ‘전체’ 포함",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeS15U1V5T18tU2k5M3o0Qi02YzJuUklnWHd1UFdNcDNfZlN6X050WEN4WWtsbVNPOXlmU2lFcUV0WGVkR012RngtSWZFaEd0Tl90aXBLNG5qX05zQUgzaDBvM0ZrMTR6SDRR?oc=5",
-      "source": "아유경제",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "[아유경제_부동산] 소규모주택정비사업 인ㆍ허가 의제 대상, 용도지역ㆍ기반시설 관련 계획 ‘전체’ 포함 아유경제"
-    },
-    {
-      "id": "e56df21c94b3d957",
-      "title": "GTX-D·E, 인천발 KTX 공항 연장 국가철도망 확정…172.7조 역대 최대 SOC 투자",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBS1R2WlVieWJFQnVnQ0I4TlF0MVhvdFRoYWZKc3dKZk1wdGQ4VVRtdkdDai1fM1NxUUN5UGtIZ05jekFLV2RIRlRib0txR3NMVVd4WW9uZWRDT0NCUTJfUm42Z1Z0YThUX3RwRA?oc=5",
-      "source": "아시아투데이",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "GTX-D·E, 인천발 KTX 공항 연장 국가철도망 확정…172.7조 역대 최대 SOC 투자 아시아투데이"
-    },
-    {
-      "id": "280e970cafd5cc51",
-      "title": "16년 기다린 양산도시철도 마침내 개통…부산·양산 ‘25분 생활권’ 시대",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xVU81cFl5M1k0VkpuSHZhMENjLTdLdjd5QXE2cWpxV01DNk9BR1NWd1VmWTJudl9nOTNUb2VEQW9SODg2NE92dGtLYTQwZWY5TVR2cU1Tdy1Bem5wSFpSS1k1QmQtUF9QR044LVNR?oc=5",
-      "source": "아시아투데이",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "16년 기다린 양산도시철도 마침내 개통…부산·양산 ‘25분 생활권’ 시대 아시아투데이"
-    },
-    {
-      "id": "031232ec71702f9d",
-      "title": "고양 덕이동 민간임대주택 사업 또 제동…시, 지구단위계획 제안 '미수용'",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16SWg5Tm0xQTFVVEZ2YVF6RnZNZVQ1UkZPNEVnSVdPTnVva3NEc0luUnpWanNlNzJ0VUVHaEE3X0JkVDQwNUktV3g4TmFZUVowQzFjMUt5YU9laDRlLXRVYg?oc=5",
-      "source": "아시아경제",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "고양 덕이동 민간임대주택 사업 또 제동…시, 지구단위계획 제안 '미수용' 아시아경제"
-    },
-    {
-      "id": "83a0c9d2460c7dbc",
-      "title": "춘천시, 원도심 재탄생 ‘리본시티 프로젝트’ 본격 추진",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzZVJRWFE0VjlPNWotTGxLNDc0ZG9KYmpsV2N1bGJpUFkwX29odFB5YTBYdnY0aHlicWJLaFEwa0QxSkZjYmxILXFOMEZ1Ry1xclhCRFZqaVUzQ0t4SWdGQmpSd0FlZEc1UHhFVVBpdlk?oc=5",
-      "source": "신아일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "춘천시, 원도심 재탄생 ‘리본시티 프로젝트’ 본격 추진 신아일보"
-    },
-    {
-      "id": "b0555327a98595a9",
-      "title": "시흥시의회, 민생현장 간담회…복지·원도심·상권 현안 점검",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KWDh2TmxUZmZQTEh1MW5SMGUzU2QwSTRIaVo3aFJPcjZuMlN4V05FYWNoWmhYS2VubHpGbVNVYmhaYXFvTkNJQkNxU0ZEY3RYdXFxbFRtcWFYQ2hZeDY5UGdMZDBLMXVkcEVDdk92bEQ?oc=5",
-      "source": "신아일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "시흥시의회, 민생현장 간담회…복지·원도심·상권 현안 점검 신아일보"
-    },
-    {
-      "id": "25726c0929db390b",
-      "title": "강원도, 빈집 정비·활용 정책 성과 인정…대통령·장관 표창 수상",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zOTJmT3M2OXBfeC02d1p4NEQtZUlDWFhUa3hSU3NKdVpPMTNEVHhuSlgzX3gxRF9nTXp3eG92QVdUNVNrdjFuekdwUFZvZDVBU1d1QmxFRXgzX0NtMnhRMHBhSHdVVTJEcktsNDlhWHU?oc=5",
-      "source": "신아일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "강원도, 빈집 정비·활용 정책 성과 인정…대통령·장관 표창 수상 신아일보"
-    },
-    {
-      "id": "9abe5bd6913d58ed",
-      "title": "영천 완산뜨락협동조합, 도시재생 자립운영 우수사례 최우수상",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQmhqM1BJWjJ4OGtUWVJZdEZoWnh0TU9POE9xVVJOcTBLQjVncDZvNGJmbFZlaUJ6aVg5YlNDSUxOTFlqQlo4ZlZZclBtS2hOR1Rxcmlpcmo1SV94ejRIY2RVdzY4T1VXNG9HNF9sWDc?oc=5",
-      "source": "신아일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "영천 완산뜨락협동조합, 도시재생 자립운영 우수사례 최우수상 신아일보"
-    },
-    {
-      "id": "2deebee639de0ad4",
-      "title": "광주시, 제5차 대도시권 광역교통시행계획에 GTX-D·경기광주역 환승주차장 반영 환영",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRRUR5QVEzX0NaSW1RbXV0Y01xdzM3Sy1UclFOeHpSdGtzQ2VCUEVDQXpUTWxLdGI2Zm9VZ3lXa3p0bHhnLTJPeHFqLVJMUE11dklhajZoY09QeFE4c3R6bkdR?oc=5",
-      "source": "시사매거진",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "광주시, 제5차 대도시권 광역교통시행계획에 GTX-D·경기광주역 환승주차장 반영 환영 시사매거진"
-    },
-    {
-      "id": "a824ddf5628e43d3",
-      "title": "서울시 주거중심형 민간 도심복합개발 용적률 500% 이내 원칙",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQmp4REZRS24yUWxkNk12ZGJoLWNaYmxmQkZOdWF5UXdvZm01SXhtNWRzaGprV0cxOVNHNm10Mmp5YWI1TFVwSVNWM0tmMTJ4YS1PdlAzOFpNOE5kX185TThUZTFmRjRpSXYyNUV3?oc=5",
-      "source": "세이프머니",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울시 주거중심형 민간 도심복합개발 용적률 500% 이내 원칙 세이프머니"
-    },
-    {
-      "id": "9fd9ce0617c39cae",
-      "title": "서울시, 역세권 민간 복합개발 용적률 500% 원칙",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQmp4REZRS24yUWxkNk12ZGJoLWNaYmxmQkZOdWF5UXdvZm01SXhtNWRzaGprV0cxOVNHNm10Mmp5YWI1TFVwSVNWM0tmMTJ4YS1PdlAzOFpNOE5kX185TThUZTFmRjRpSXYyNUV3?oc=5",
-      "source": "세이프머니",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울시, 역세권 민간 복합개발 용적률 500% 원칙 세이프머니"
-    },
-    {
-      "id": "cb765d5dde24a345",
-      "title": "안양시, 평촌신도시 올해 신청 6개 구역 모두 특별정비구역 지정",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YcGpSWjNPU3hxaTF4d0h4ZlZMWVk1WGJ2YlMyRWFNSEJ2enlCbWQ3QWNtZk5yNXFLOVA2LXliTEV3UUJQcjNUN0lvYWNXZDlDRW5wd3ZUSnZ1NXgxNEhN?oc=5",
-      "source": "세계환경신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "안양시, 평촌신도시 올해 신청 6개 구역 모두 특별정비구역 지정 세계환경신문"
-    },
-    {
-      "id": "372ea5966f16e6f8",
-      "title": "양산도시철도, 31일 개통... 양산 북정~부산 노포 25분 연결",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ual8tQ3RGX0pmS3ZxajZWdDJYNmhUMkdwMlVLMXBTTnktdHZjV3VRS2daRWZqM2RWYWxab3JKVkVZYXdmY1BNQXpQTTk2ZWhnSDlIS3hIYWlVU3VPbXVn?oc=5",
-      "source": "세계환경신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "양산도시철도, 31일 개통... 양산 북정~부산 노포 25분 연결 세계환경신문"
-    },
-    {
-      "id": "8048156c6e9b7a91",
-      "title": "서울시민 주거면적 넓어지고 주택만족도 5년 내 최고…청년·신혼부부 개선 뚜렷 > 보도자료",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PNVprMWpFb0xFYWc3NnB4QkhVOU1odF9Ea2RPRTBsN216S2IxdnVPRDJJMGZweEZXUHI5czZjd0R1N0tiWHQ2TjNmekxVZlFpMXlETTBvcklCbGNfVTVERzVrNG5rUFhnVW9NeDA5aFpsRmFJ?oc=5",
-      "source": "서울특별시",
-      "category": "정책",
-      "date": "2026-12-30",
-      "description": "서울시민 주거면적 넓어지고 주택만족도 5년 내 최고…청년·신혼부부 개선 뚜렷 > 보도자료 | 서울특별시 서울특별시"
-    },
-    {
-      "id": "e9924a65ea56edc5",
-      "title": "김해, 원도심 재생 ‘RE:CORE’ 공모 경남 대표로",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WYnlkWjk2cnV1bmlHQ3VmZjNGcmg3anZmcDRiWmJDbDM5NWlvZnhjbWRqNzdPYVNiNmNNamJqb2lEWXE3eDU3a1VkSXc0WUEwRUh2dHlWbUtlUmJFbE9BMUhrdDNDMmhyRlFmVdIBb0FVX3lxTE5JSGNKUnhaT1hDRTZOSHgxaW1Ta1c2bEZ1ZGZwQlpURmhKWEM0Z2VyQzJ2RkY4cG5WQ0xmYWloN2JrQlV0WWpPc3U1NzdiQ3ppTXBONGxVaFNsOTVxOHlqX0F2a3ExRkJwYXl4TG91MA?oc=5",
-      "source": "서울일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "김해, 원도심 재생 ‘RE:CORE’ 공모 경남 대표로 서울일보"
-    },
-    {
-      "id": "b48f310b385b47c8",
-      "title": "서울시, 역세권 민간 도심복합개발 본격화… 용적률 500% 원칙",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9adzZVM1VHd3NORmtWNDdjaE82dEpFbDJzejVCTXcyS3hvXzg4WHZKa1FxcWxlaDM1ZV9LYzRXSV9laHFBSjNFZXN6U0V5dHNhUWxJ?oc=5",
-      "source": "서울신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울시, 역세권 민간 도심복합개발 본격화… 용적률 500% 원칙 서울신문"
-    },
-    {
-      "id": "c8a7a64feb4c9665",
-      "title": "김해시, 정부에 광역교통 개선 3대 과제 전달…",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tcXkxLXFsNkNlZ09DUjllTWRPNVpPUF80UjBaMWRKWk9mZVJKZ3Y3b1NpMEJJc0ViRlVZVUl0Nmx5RjZRU0ZTajN4ajE2aFhkRWQzcVdyZ3pyaEY1c2lJTFpWOFE?oc=5",
-      "source": "서울경제TV",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "김해시, 정부에 광역교통 개선 3대 과제 전달… 서울경제TV"
-    },
-    {
-      "id": "01f2fecfa94744a3",
-      "title": "천안시, 재개발로 떠나는 세입자에 ‘생활 터전’ 보장",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fTXotZFh0cWkyUHMtbjVUdEdwYUg1aWhWMGVHbUdWWE04OVpzSUVaVEtSS0xEYkxzeGEzQUVNUDdzM1FrZC1DR2pFWUhKRmR3Vm9XYl82eFBIMDQwRV9RTm9Sbm8?oc=5",
-      "source": "서울경제TV",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "천안시, 재개발로 떠나는 세입자에 ‘생활 터전’ 보장 서울경제TV"
-    },
-    {
-      "id": "2cff886534da7ee6",
-      "title": "민간 도심복합개발 용적률 500% 제한…과밀개발 방지",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfMHJBRGxWMEpIYV81eEl6RnhNUjNDZWU5dE1mWDR1czV5eWVDck4za3J4MW1fdDBlVl93SWFJRzk5SmRzRUcza0pPWHd0LTlfUmfSAVNBVV95cUxQWEMzQllFbXBKSVo1LTc5VDJwNUFTN29RaGw3T2lVYWM3czZSWWptQ3YyTFB6QUNZYzN5REVaUFlEUFRoX2dfSU5ENzdUcXZTOWk1UQ?oc=5",
-      "source": "서울경제",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "민간 도심복합개발 용적률 500% 제한…과밀개발 방지 서울경제"
-    },
-    {
-      "id": "e8d8752e03148526",
-      "title": "지역 대표 상권 키운다…중기부, 골목상권 300곳 발굴",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QbVQtR2V1d1NsbnoyUGpQanM5WjdaMktKQ2RibzVBcUpvQ0Ytb1ZsNUFTVU85eHN6WEhkMmJ4d0gzTXZ4YnpLak9VZzVlMFRYa0HSAVNBVV95cUxQaDlhQXpjbTFtN3d4NF9YRFBlWUFUWnhFVzY3Ri1NdjRneDNuTkJ3QS1fSVpVdXJRQUw0ZGhfSTRKbnN4SHBaUkp4a1pGOExxRFhQWQ?oc=5",
-      "source": "서울경제",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "지역 대표 상권 키운다…중기부, 골목상권 300곳 발굴 서울경제"
-    },
-    {
-      "id": "86635feae936e057",
-      "title": "중랑구, 신내차량기지 이전·6호선 연장과 GTX-E 노선 신내역 정차",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yT0xaaTB4N05BM2kzYURSQ3RPcENzdFNkdzVad0VYb3hUcUpiWWZ2MFhzYUZOUkdPWjVGeGRadkVIelRBN0ZzeHFmNTVBWUZQZHp1OXU1ZDBlWDJyUnQyX2Q3cHQ4M0haQ3k1em0xeWw?oc=5",
-      "source": "산경일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "중랑구, 신내차량기지 이전·6호선 연장과 GTX-E 노선 신내역 정차 산경일보"
-    },
-    {
-      "id": "9d27c6694b8ecb5b",
-      "title": "바닷속 밀도 경계에도 파도가 친다…내부파의 원리",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQjB4MEVDUW91MHUzcnR2Tzg0ZVhpcVNfMGVfU0xWRnJmbzJ0d1RrT3FwcGk1bm02NFBXeHFtTzY1OUVWM0s0eFRPWWFKLXlfLURUWlJTV0NhcFpubnllTG5LQTJMUQ?oc=5",
-      "source": "비건뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "바닷속 밀도 경계에도 파도가 친다…내부파의 원리 비건뉴스"
-    },
-    {
-      "id": "5f89d0fb3ecbb627",
-      "title": "대전평촌산단 \"최대 필지 분양 성사, 이차전지 소재 거점 들어선다\"",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpd3BjTjl6LXJpUFhzYld2SmFUV3JEeWtQMFNodWc3cFdabWREbzcwYzdUVUZaXzQ2ZzFyUFFldmJVY24xMGlV?oc=5",
-      "source": "브레이크뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "대전평촌산단 \"최대 필지 분양 성사, 이차전지 소재 거점 들어선다\" 브레이크뉴스"
-    },
-    {
-      "id": "a80ce99bb6a98b0d",
-      "title": "김해 원도심 재생사업, 경남 대표로 정부 공모 본선 진출",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yUWoydVF1Y1o2R0ZNd2xRNWJlQ25CZmo1aGJrNWY3eWl2a1EwemNudkotbTgtWlFlMHJCbzdxaEw1cUg0OFdZOQ?oc=5",
-      "source": "브레이크뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "김해 원도심 재생사업, 경남 대표로 정부 공모 본선 진출 브레이크뉴스"
-    },
-    {
-      "id": "fbca70db4ed64412",
-      "title": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 4주)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VSnMybFJTUmwtV2paMmNZeUVUUjFOd1gyQlN4MU5vcVUyVm9HTnA4UURsVDlabmxhZFowazZkUWd3QUVXQlFxU1UwZjE4WUNUT25MRVRYQ2plWDZlZUtn?oc=5",
-      "source": "분야별 정보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 4주) 분야별 정보"
-    },
-    {
-      "id": "6d37910af787e9c4",
-      "title": "서울특별시 주거중심형 복합개발사업 운영기준(2026.12.29.)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VM2IxUE1uamJ0ZTNmSXBaNkFZdkRzVU1tWmVmNnMtNlM0TWx5UmFTWXRIZUc0LS00cVk5YXlhQnA3RnpYVHNXclF3QlBUVjJWR0ROcWRoYkp6T0ZyaE9B?oc=5",
-      "source": "분야별 정보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울특별시 주거중심형 복합개발사업 운영기준(2026.12.29.) 분야별 정보"
-    },
-    {
-      "id": "b15368108f8a66a4",
-      "title": "휴먼타운 2.0 특별건축구역(강북구 수유동 522-31번지 일대) 관련 서류",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVMzlqQ3h3T2I4blRhTFQ5OHFLY01YcGoyQXlHZ1NpMTJ3MmVNZ2x4QWN4WjdleS1rSzBOaE02dGFnQ2Rna2lBLXNoa2RfZm4tMnRfTWw2RGc4eEVYeEI0?oc=5",
-      "source": "분야별 정보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "휴먼타운 2.0 특별건축구역(강북구 수유동 522-31번지 일대) 관련 서류 분야별 정보"
-    },
-    {
-      "id": "928f923b07e7a1ab",
-      "title": "부천, 수도권 서부 철도교통 중심지 도약 … GTX-D·E·F 국가철도망 확정",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ROWpMeFZya3RNN1ZyMHAzc1F4dnNXLUZJZ0pwTGFRYUt3ZG9hWU5TOVdGRTExUTYtRDl4U2xVbTJ4Q0VYcHluLU81R08wZlIzOU9falE2UzNLM0plV1dRMXEyMzlGSXdmOVE?oc=5",
-      "source": "부천포커스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "부천, 수도권 서부 철도교통 중심지 도약 … GTX-D·E·F 국가철도망 확정 부천포커스"
-    },
-    {
-      "id": "300a8f10c28b66b6",
-      "title": "뉴스테이 포기도, 일반분양 전환도… 감만1 재개발 ‘답보’",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYM0hLNGlJUXh6WktCbG9NSE53X2g2bU1IZVBBSVU1V1g3VWdBM2F3NU5EcUNTSGl0b1h0Q3ZqTjk1S3ZFUjlNdWwxeHZKX1FqUExfclA3aGtyZTZxRmNCbGFXd3ZaOHBtZ3lOdFBUUjFZQXRB?oc=5",
-      "source": "부산일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "뉴스테이 포기도, 일반분양 전환도… 감만1 재개발 ‘답보’ 부산일보"
-    },
-    {
-      "id": "1f2b5b28973ab478",
-      "title": "365억 원 도시재생사업에 ‘성큼’··· 김해시, 경남 대표로 본선행",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wd1dfNHFGbFM5M3NuOThwaGxCNEl0U2RLT1gyU2U4U29oaE5QbGRlNWF4anZoZkUzZmFreUVLOHhOdDdFQ1lCN1E0QWFtb3lnRzZybDduTkU4bGhwV3BvWGotclpjRElaMlBsU251cnFkN2ZPeWJ4cA?oc=5",
-      "source": "부산일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "365억 원 도시재생사업에 ‘성큼’··· 김해시, 경남 대표로 본선행 부산일보"
-    },
-    {
-      "id": "c6e32b9ce9c5cb82",
-      "title": "개통 양산도시철도 타 보니, 버스 55분 거리 ‘북정역~노포역’ 25분이면 간다",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RYzJ0aWRfNFlsYnFtRFE4Q09IVlR1QV9rNklkeDk0Tnh6a2ctcjVJa1d1M1pMdmI1Mm9vTzhnd0pXTERUNjI1bDJSS1lEUHluQlZMM1ViQW1NVWlnVm8yU0xCWnhHMC11RnI5T29HdF8xZ1RLZEJV?oc=5",
-      "source": "부산일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "개통 양산도시철도 타 보니, 버스 55분 거리 ‘북정역~노포역’ 25분이면 간다 부산일보"
-    },
-    {
-      "id": "208816a5d9836919",
-      "title": "김해시, 국토부에 광역교통 현안 지원 건의",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmUjBBWGJpNko2ZjVHWGVlYmpDQU4waTlVRHdxVEFGbnhWRkptU2xJYWNZYzdoWXBSVG5tRDFOSmhPRkNjSEZGQnE0djJhS2lGQk5fVHk0dmRTMU9pcHBmUEdEMlk2VkdKWlZCNmtjNlJvRW1uWGNB?oc=5",
-      "source": "부산일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "김해시, 국토부에 광역교통 현안 지원 건의 부산일보"
-    },
-    {
-      "id": "88eddf94a6dde1c7",
-      "title": "[영상] 개통 양산도시철도 타 보니, 버스 55분 거리 ‘북정역~노포역’ 25분이면 간다",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jQTdWRzZjQVRpRlFzZGRZWE04TF9EMTBWQVdSX25RLUVPbXlGeHpxWDg3QWh5U0tMV3owak9YWFU2aHVCR1M0VGlGMEFwTUoxdmN4bFVZYWNKRHBjWllLTHRfWF9fYkVfcDhRTHhyeTJwc2Fk?oc=5",
-      "source": "부산일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "[영상] 개통 양산도시철도 타 보니, 버스 55분 거리 ‘북정역~노포역’ 25분이면 간다 부산일보"
-    },
-    {
-      "id": "cf459c7ac12da634",
-      "title": "경주시, 원도심에 스마트 안심가로등 20개 추가 설치",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBeW9kWkdYZThmaU9Fa2FvdWs1Rm1pbW5HNW8wNUsxWlg1eGpUODlJaVd0WmNhWVliaDZNYVJpOC0tRzFLb0J3bDZVX1VtTlVRS2JYUHlCYjVheEUyLUN5WjhvVjYwVVdYZGhn?oc=5",
-      "source": "보안뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "경주시, 원도심에 스마트 안심가로등 20개 추가 설치 보안뉴스"
-    },
-    {
-      "id": "13eca8eb32bbf934",
-      "title": "5조3336억원 재건축 부담금…재초환 줄소송 본격화",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTZ0IwQk1aRlJJd19EWmdtZURsZVlPZF9ISHJiMmh3SmVKSDZielB6WUJZVEVwUWFlenVLdU1PMHJxd2daa3RPNkg0aVI0YkJXWmxyYlZtUkZJY0R5Q0ZxanE4Sk7SAWhBVV95cUxQbXdld1NSN3kzRGNOajdVNldYS1l5ODQ1eXJkX09ycmpvWExzUWd6ZlYxR291U0daenl2TC1sb3lxX0x4Z1ZaeU1mS3k4Xzh4T3RONzdTV0hNUEdZSWlyX2lvakJCYVAySA?oc=5",
-      "source": "법치뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "5조3336억원 재건축 부담금…재초환 줄소송 본격화 법치뉴스"
-    },
-    {
-      "id": "cb75769fed05ea53",
-      "title": "주거중심 민간도심복합개발, 용적률 500％내로…\"지역 특성 고려\"",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1l4bVhoOE4yWHM3VmlaVjl5aDRyV0NQNnYtdWxDaXdFREl5MmRHOS1vU2RzVE9xMUhKX2lPeUtyWWIwZ09ZSlpHR3R4YzFhWFNWU3cwY3ZlWkdyaENIVHphZnJIblBCYzFEemE3Y0NROXlFSUhzU1pkWlhtdFZtS08wdzE4UQ?oc=5",
-      "source": "미디어재단 TBS",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "주거중심 민간도심복합개발, 용적률 500％내로…\"지역 특성 고려\" 미디어재단 TBS"
-    },
-    {
-      "id": "f6e2299809d797c1",
-      "title": "중랑구 “신내차량기지 이전, 제5차 대도시권 광역교통시행계획 반영”",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kSExCRkNqdjdOMXFuRmp1eGVzbHV4VEVjdEM0V2lWN3diVlJPXzJCRm9oX3NjcDI1dXRBQmNiMzNmcDgyTW40cnI0NmRUbzNL?oc=5",
-      "source": "문화일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "중랑구 “신내차량기지 이전, 제5차 대도시권 광역교통시행계획 반영” 문화일보"
-    },
-    {
-      "id": "6e6e4dfada1b393e",
-      "title": "“골목상권 악취 잡는다”… 하수관로 정비",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11eDJySUdMYkwzSFhTOUdZZG9nRHBGZFFxeEV1OTBrLXFCQTRhRm5MWFhMT2drVWZOMWxIYXNZeUtMd1BDcFZMVE51M09maktm?oc=5",
-      "source": "문화일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "“골목상권 악취 잡는다”… 하수관로 정비 문화일보"
-    },
-    {
-      "id": "86a3c73bc78c0ded",
-      "title": "[속보]‘재건축 대박 끝났나…’ 반포현대 1인당 2억대 재초환 부과",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VUzFPQzdUNFlhRkRSQzdKakJkQnJxOGhSMEwzdl9UeHdpdlFFcFhKMllSeHNfdFhGTFBBQ3V2c3FKWFRHM1A2N3gwSVlFMmRs?oc=5",
-      "source": "문화일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "[속보]‘재건축 대박 끝났나…’ 반포현대 1인당 2억대 재초환 부과 문화일보"
-    },
-    {
-      "id": "5baa985fd4840047",
-      "title": "서울 역세권 노후지역 고밀개발…용적률 500% 원칙",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RS1sM2pGOHlXcnVhOFB3eUo0YTgtNExDendTYTVuZ3Y5Q0NtUXdYNnFNQ3FES2t4OC1NcmdMUl9aR1I5Snh4b0ZfOThXa2ZwUWtkNU5MYkQ4Y0lLQ2dFLQ?oc=5",
-      "source": "메트로신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울 역세권 노후지역 고밀개발…용적률 500% 원칙 메트로신문"
-    },
-    {
-      "id": "31e1638b44a19f72",
-      "title": "경기도시장상권진흥원, AI 시대 골목상권 활성화 방안 모색",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uam5Dczk3dnpKSHFjOTJqQzRpSW5GVlFUSFBQM3dYMTc0THgwaDRsQzNmaVp1RWg5RWw1MkptbmthSk1TMzJDNFJuQzFaRk9GSmZsX3MxWk5VSlRtTHRqNw?oc=5",
-      "source": "메트로신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "경기도시장상권진흥원, AI 시대 골목상권 활성화 방안 모색 메트로신문"
-    },
-    {
-      "id": "1f9befb11fdf08eb",
-      "title": "고양시, 덕이동 민간임대주택 지구단위계획 제안 미수용 결정",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XYjJ4X0UxZ056MjV1Sml5QVh2dHM4eXZFVzBPZEx2c3RZUVVscVFtZzR3RXZQWHZOLWp1bkY0X0ZoVFJUVnZLTlhYb19MSFdITjlPam4tMnQ3R1RpZXYyeQ?oc=5",
-      "source": "메트로신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "고양시, 덕이동 민간임대주택 지구단위계획 제안 미수용 결정 메트로신문"
-    },
-    {
-      "id": "124301fb30ac26fd",
-      "title": "중기부, 골목상권 300곳 키우고…관광상권에 최대 50억",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzV2RYYWd6b2Z0ZDhQNDJpeWRNTktmS3F0MXhLbFUxYnA1b2ktV0QzWUFkbnk3UFM3bnZhNll1Mk90VWU4X3lIV1l5VXBhR2o2M280QVphbVdwU3BGWUlSLVZWay0?oc=5",
-      "source": "매일일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "중기부, 골목상권 300곳 키우고…관광상권에 최대 50억 매일일보"
-    },
-    {
-      "id": "a515f56aa9a65a37",
-      "title": "구리시, 제5차 국가철도망에 6호선 연장·GTX-E 신규 반영",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLdm5WM3A2RVZvMHVxdjJfdGNXdGJGeUdMZDJxUkVkajcwcE9tMHlCRWZGNUQ4MUxWbDdNRmxkZUEyNlVKWDdlLWR6UlJvRXlmLVQzemFwckZrU216TDBldHV2REg?oc=5",
-      "source": "매일일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "구리시, 제5차 국가철도망에 6호선 연장·GTX-E 신규 반영 매일일보"
-    },
-    {
-      "id": "a0007c6f0f3abd55",
-      "title": "광주교통공사, 도시철도 2호선 무인운전 안전체계 구축 속도",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kU1c3STluQ0VuVXg4WndmUVljSGJBOGNCZHJOQk9INGdJOGVWUzlfb0JfLXh3ZUcta0VJVlp5NWxIQnBDV3d2X2JFWXhFREppTWJZaUp5dkM3NHVVNUNaeFY4dU8?oc=5",
-      "source": "매일일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "광주교통공사, 도시철도 2호선 무인운전 안전체계 구축 속도 매일일보"
-    },
-    {
-      "id": "9a09152f0687e01e",
-      "title": "인천시, GTX-D·E 국가계획 반영…철도망 확충 본격화",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETzJ2c2szRWVRQnZGME1BUDZiNWh1enFEMnV6RzQxTXZFckp6RjBEZDF3LTFObU9EU2ZpMVcwVjRqUVpycEV2VTZLcXR4Rnp0MmloMDRyZDhSV0FlZ05NWS1XYkM?oc=5",
-      "source": "매일일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "인천시, GTX-D·E 국가계획 반영…철도망 확충 본격화 매일일보"
-    },
-    {
-      "id": "d44fd675d7b4287f",
-      "title": "영주 동서횡단철도, 영천 도시철도연장…국가계획 최종 반영",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ySXpQbElsZ0FJZnRsN0pYVjBXWFFlMUY1VERRWVdpWVo3bjFpQ0lNazhRX21uOWw0aVE4R0xwWDJoNTdZMlphQWVCbElFUWg2MWxZVjcybFg2ZmFtcVZISWRB?oc=5",
-      "source": "매일신문",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "영주 동서횡단철도, 영천 도시철도연장…국가계획 최종 반영 매일신문"
-    },
-    {
-      "id": "1f6f302c2107dc73",
-      "title": "관광객 발길 원도심으로… 부여군, 석탑로·궁남로 새 단장 추진",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iN0JrQjJlcXN1UWlxbzFMazE1bGFWMDlDQTVjeG1aWWNsWVRLVUhpSERPM1JKektYLXJjUEtPRVFiNURaZ3FIM2JSUzZsb0tnSHJTQlAxNTN3QnktZ3N5bXN6VndCVFIwelV4aTJqdWk?oc=5",
-      "source": "로컬투데이",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "관광객 발길 원도심으로… 부여군, 석탑로·궁남로 새 단장 추진 로컬투데이"
-    },
-    {
-      "id": "76c4ea007db1ef0f",
-      "title": "\"웃돈만 20억\" 노량진4구역 재개발, '1+1 분양' 갈등",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ucEF4SVRwNVozMGdkclM3QXpJNVZINWtkRVBUb1U4NVN0eDEweEthbUdxVjlpaG42OEVhNUhjMXg5cTNoTW53dHpNWkNhbXVHZ1czMkFja25iMEhrcC1JaXlvb1RmQk9rUTFVWTdFVjJ6WGVQSDhaQ3prWEZmRHPSAXNBVV95cUxNclNKeTM1bnlJRzVVVEJlc1gtQnQtaGY2ZWo0UFhrV3Q5WGFMZDdhQjFxZU5OZGNlX3FpdHZST3ZNVUQzTzJzYWdITXRVVTVjVTVqc0ZrU0IxWENhV05XaXE1Ykl5Mm9paUJpR1EwdWp0aUo4?oc=5",
-      "source": "땅집고",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "\"웃돈만 20억\" 노량진4구역 재개발, '1+1 분양' 갈등 땅집고"
-    },
-    {
-      "id": "e40fda4eb344eb23",
-      "title": "서부선 도시철도, 민자에서 재정 전환 추진",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FelBVTTRMWUR1LVlxbXpYMjhnYXdWRjJYamh4Vm5JSThIRnp3cUhDY18xVVVsYkNNTmxVZk5mU21iRm4yUW44bWlDNnJONmdGWmRJVVNobDE0T0k2NFNFZHRlc2Nsdw?oc=5",
-      "source": "딜라이브뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서부선 도시철도, 민자에서 재정 전환 추진 딜라이브뉴스"
-    },
-    {
-      "id": "d47b76d5d1ce37b2",
-      "title": "서울시, 주거중심형 민간 도심복합개발 기준 마련…내년 상반기 공모계획 수립",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGc3FYT3pyTDcwcTdsQS0tOUFHaGluSzE5Z1M5NWtCS05qLXRWdkg2aFdVVDdlSEVBdnJGTlloQWpKQ01vdjZZclNNeVgzbV9pN1gxcmlsMktHcWx5VnlnSEhad2pyenFT?oc=5",
-      "source": "디벨로퍼뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울시, 주거중심형 민간 도심복합개발 기준 마련…내년 상반기 공모계획 수립 디벨로퍼뉴스"
-    },
-    {
-      "id": "50e4bffb0502f9ae",
-      "title": "창신10구역 재개발, 40일 만에 동의율 75% 재확보…사업시행자 지정 재추진",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11VHpsZWxCbEZRM2Ztb1VZN29qSTZJMjZSM2dHTEZGZ2FtV1IzS3lQS3ZlN2NER3hpYzFhR3dtbUFKU0VLTUhTU1hvQl8ybS03SFNNalFOTnFMbkpSR3pSYWszbExFbVpN?oc=5",
-      "source": "디벨로퍼뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "창신10구역 재개발, 40일 만에 동의율 75% 재확보…사업시행자 지정 재추진 디벨로퍼뉴스"
-    },
-    {
-      "id": "50e053fd3b1e3238",
-      "title": "카톡 친구 340만 명, 지역 골목상권에 활력",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uOFg0SExvRTBFeHQ3RGhuMmpxV0RNLVZlcWxXX25YM241TnRUV3ZDbTN3V0JKQ1Vpbldnb1RZNXJhRnFUbV82VDJlaUFKZmF2Vm5qNDhtWFcwMnBWMDVKU1ZTMGNwZHNIbzNJT3dLQ05HczdqSGfSAWZBVV95cUxPeHRUWXEwaTJtSURkREhWdXl2YjNQV04xS05NVkt5dnk4WUNyUDhOZXAtY2ZoVml0Vl95aE1mZFVBMGEySWota3ZacGVRX3czblZKdGJDRGRBdDlXVlpjVEo0aEtuZlE?oc=5",
-      "source": "동아일보",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "카톡 친구 340만 명, 지역 골목상권에 활력 동아일보"
-    },
-    {
-      "id": "50cdc9821060ba59",
-      "title": "이문4구역, 임대주택 328세대 줄어드나",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03Sm5lYkVfYlp2Q01vZkpBUTVPbllfeVYyc2tvU0xCZDVpZkl0MlQxU29FemJMR3k4ODNFeWZuNVYwREtJaXhBbnNuLS1MeWw3M3lmT1lia0NoQnZfbHpsQkx3?oc=5",
-      "source": "동대문 이슈",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "이문4구역, 임대주택 328세대 줄어드나 동대문 이슈"
-    },
-    {
-      "id": "01003ad72db3982c",
-      "title": "서울 역세권 노후지역, 용적률 500%까지 도심복합개발…내년 후보지 공모 준비",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQWI5d3lhdmF0R3VMMW9xYVZTYWpKU0pjMmNmR2E5RHhmMXVZSGpXU3JkRkRUVXRxb0RXTm1PYWR2ejFwbzdEVzdiVFBpbi1NYzB2dHE2cThxd0NheHlLR2N2a2JqeEVfakVDXw?oc=5",
-      "source": "데일리하우징",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "서울 역세권 노후지역, 용적률 500%까지 도심복합개발…내년 후보지 공모 준비 데일리하우징"
-    },
-    {
-      "id": "b705ec3a7d216891",
-      "title": "평촌 초원부영 재건축, '용적률 345%' 승부수...2121세대 특별정비구역 지정",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRnZ3eXZ4VzBYRWdlbGpYLXdlQzFmZFZ1dHhNOVNDNS1vT3U4VkN6bjBRNXkyTV94MThVYUFSbVk5LWFVMGlrbEhidnhMZ0s5RWhUSTlFdVFuS3hKN2pWRjB5WlA5NWphZnFjZQ?oc=5",
-      "source": "데일리하우징",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "평촌 초원부영 재건축, '용적률 345%' 승부수...2121세대 특별정비구역 지정 데일리하우징"
-    },
-    {
-      "id": "dc3932bc43353df8",
-      "title": "곡성읍 골목상권 새롭게 도약, 골목형상점가 6곳 지정",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNV3U5ZzR3NlpyTExKdjhOVVZGT181ckdoSmVPWHlsR05FSF9RLXBISS11OS1naHVtR2g2VEVGTmNRX3hYZFVTRndnVTcyY21UTWJCSmhsb0VCNTJtOWtNdmtnY3JUMFNxN01rMndvRFV6T21DTjFFWDJidmZsSnJMWHlfUldPMU9vbjU1WjhncmIwRG52ZnF1bEJiWTBLVjdnNFpxcy1lb05XcDZNMnpUckRQN2RwSXBGSGdITjE3Q1RaYUVKZ0tJMFBrbXE3bFhsTnlJa1NMZS1KcWVDejVlVWtFNnk2VkpxMENURmRQemtMQURVMTZFMUZVaG5wUVZDS3hQQzRDdDl6U2l4cHEteDBKZkpEalFYTTBuSXA0UndOdlpEQ3Fvcl9aRklMWTNWRTdORl9BbGdzV3pNN0hNbHlwVnhaN292VDlZVUNn?oc=5",
-      "source": "데일리뉴스",
-      "category": "기사",
-      "date": "2026-12-30",
-      "description": "곡성읍 골목상권 새롭게 도약, 골목형상점가 6곳 지정 데일리뉴스"
     }
   ]
 }
